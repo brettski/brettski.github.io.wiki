@@ -35,4 +35,4 @@ To play, type `!slots` in chat, followed by a bet amount.
 | 🍺 |  x2 | Exactly one |
 | 🪨 |  1x | One or more* |
 
-* This rule may be disabled
+\* This rule may be disabled
