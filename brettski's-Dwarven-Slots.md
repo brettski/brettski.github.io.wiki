@@ -27,11 +27,12 @@ To play, type `!slots` in chat, followed by a bet amount.
 | 🏔️🏔️🏔️ | x50 | |
 | 🍺🍺🍺 | x20 | |
 | ⛏️⛏️⛏️ | x10 | |
+| 🪓🪓 | x20 | Any order |
 | ⛏️⛏️🍺 | x3 | Any order |
 | 🍺🍺⛏️ | x1 | Any order |
-| 🪓🪓 | x20 | Any order |
-| 🪓 |  x3 | Exactly one |
 | 🍺🍺 |  x4 | Exactly 2 and no pick |
+| 🪓 |  x3 | Exactly one |
 | 🍺 |  x2 | Exactly one |
-| 🪨 |  1x | One or more |
-| | | |
+| 🪨 |  1x | One or more* |
+
+* This rule may be disabled
