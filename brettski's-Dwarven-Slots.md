@@ -1,7 +1,24 @@
 # brettski's Dwarven Slots
 
+brettski's Dwarven Slots is a virtual slot machine for Twitch chat. It runs with the help of Firebot. 
 
-## Win Table
+## Design
+
+There are three wheels. Each wheel has 20 slots. The following symbols are on the wheels:
+
+1. 💎 - The Arkenstone  
+2. 🧔🏽‍♀️ - Beard  
+3. 🪓 - War Axe  
+4. 🏔️ - Mountain  
+5. 🍺 - Ale  
+6. ⛏️ - Mining  
+7. 🪨 - Rock  
+
+## Play
+
+To play, type `!slots` in chat, followed by a bet amount. 
+
+## Payout Table
 
 | Condition | Payout | Note |
 | :---- | :---- | :---- |
