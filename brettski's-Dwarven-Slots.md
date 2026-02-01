@@ -1,4 +1,3 @@
-# brettski's Dwarven Slots
 
 brettski's Dwarven Slots is a virtual slot machine for Twitch chat. It runs with the help of Firebot. 
 
