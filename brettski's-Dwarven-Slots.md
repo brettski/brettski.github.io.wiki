@@ -33,6 +33,4 @@ To play, type `!slots` in chat, followed by a bet amount.
 | 🍺🍺 |  x4 | Exactly 2 and no pickaxe |
 | 🪓 |  x3 | Exactly one |
 | 🍺 |  x2 | Exactly one |
-| 🪨 |  1x | One or more* |
-
-\* This rule may be disabled
+| 🪨 |  x0.5 | One or more* |
